@@ -1,6 +1,6 @@
 <div align="center">
 
-# Steam Guard Telegram
+<h1>🔐 Steam Guard Telegram</h1>
 
 A Node.js Telegram bot that renders Steam Guard TOTP codes from an environment-supplied shared secret and keeps one chat message updated in place.
 
